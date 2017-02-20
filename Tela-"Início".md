@@ -14,5 +14,6 @@ A **Barra de navegação global** apresenta links:
 5. Tela "Login"
 
 O **Rodapé** apresenta:
+
 1. Os mesmos links presentes na **Barra de navegação global**
 2. Texto de copyright e links para contato
