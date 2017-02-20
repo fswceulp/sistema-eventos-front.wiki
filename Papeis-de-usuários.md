@@ -1,4 +1,4 @@
-O modelo de dados permite que um usuário acumule papeis:
+O modelo de dados permite que um usuário acumule papeis. A lista a seguir apresenta os papeis a partir do nível mais restrito até o nível mais abrangente. Nesta direção, cada papel pode ter acesso às mesmas funcionalidades que o seguinte:
 
 1. **Administrador geral**: o administrador geral pode realizar as mesmas tarefas do administrador de evento
 2. **Administrador de evento**: responsável pelas atividades de gerenciamento do evento
