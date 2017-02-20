@@ -1,5 +1,3 @@
-# Papeis de usuários
-
 O modelo de dados permite que um usuário acumule papeis:
 
 1. **Administrador geral**: o administrador geral pode realizar as mesmas tarefas do administrador de evento
