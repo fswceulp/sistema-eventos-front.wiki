@@ -25,3 +25,17 @@ O menu do site do evento permite acessar os conteúdos do site. Cada item do men
 ## Notícias
 
 As notícias são uma forma de divulgar informações adicionais e pontuais. Para a notícia há: título e conteúdo. 
+
+## Inscrições e pagamentos
+
+O evento pode receber inscrições. Nesse caso, pessoas podem se inscrever para participar do evento.
+
+A inscrição no evento pode ser gratuita ou paga.
+
+### Inscrição gratuita
+
+No caso de inscrição gratuita, deve ser possível indicar se a inscrição é confirmada automaticamente ou se é necessário que um **administrador do evento** confirme a inscrição.
+
+### Inscrição paga
+
+No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui nome, descrição e custo. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele.
