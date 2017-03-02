@@ -79,7 +79,7 @@ No caso de inscrição gratuita, deve ser possível indicar se a inscrição é 
 
 ### Inscrição paga
 
-No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui: nome, descrição e preço. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele.
+No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui: nome, descrição e preço. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele. Por fim,
 
 ### Exemplos
 
