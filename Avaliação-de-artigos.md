@@ -13,6 +13,8 @@ A primeira etapa é o **administrador do evento** configurar a avaliação, cada
 |nome|descrição|tipo|
 |----|---------|----|
 |Qualidade técnica|Avalie a qualidade técnica do artigo, formatação e adequação às normas, por exemplo|objetivo: numérico|
+|Indicado para melhor artigo?|Na sua avaliação geral, o artigo deve ser indicado como o melhor?|objetivo: verdadeiro/falso|
+|Comentários para os autores|Apresente outras recomendações detalhadas para os autores|subjetivo|
 
 ## 2a. etapa: Convidar e cadastrar avaliadores
 
