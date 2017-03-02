@@ -10,9 +10,40 @@ Um "evento", no contexto deste software é um acontecimento realizado por uma pe
 * realização (pessoa ou organização)
 * local (cidade, UF, endereço)
 
+A *imagem de divulgação* é usada para criar a página do evento. 
+
+## Outras informações
+
+Conforme escolhas do **administrador do evento**, o evento pode ter mais informações:
+
+* **palestrantes**: uma lista em que cada item contém: nome, filiação, mini-biografia, link do currículo lattes, site, e-mail, palestra
+* **palestras**: uma lista em que cada item contém: nome, resumo, palestrante(s)
+* **programação**: um conjunto de eventos ou atividades com horário de início e fim, em que cada item contém: nome, descrição, local, data e hora de início, data e hora de término
+
+## Atividades práticas para inscritos
+
+As atividades práticas para inscritos são como pequenos eventos associados ao evento principal. Por exemplo, o evento pode ter atividades práticas conhecidas como **minicursos** ou **workshops**. As informações da atividade prática são:
+
+* nome
+* data e hora de início
+* data e hora de término
+* local
+* responsável(is)
+
+Os responsáveis pela atividade prática também podem ser vistos como palestrantes, mediadores ou ministrantes das atividades práticas.
+
+## Eventos acadêmico-científicos
+
+Os eventos acadêmico-científicos possuem algumas características especiais:
+
+* **artigos**: o evento pode receber o envio de trabalhos conhecidos como *artigos científicos*. A página [Submissão de artigos](submissao-de-artigos) trata mais sobre esse assunto e apresenta mais detalhes
+* **sessões técnicas**: um tipo especial de item da programação do evento que adiciona: lista de apresentações. Cada item da lista de apresentações contém: data e hora de início, data e hora de término, artigo relacionado
+
+## Edições de um evento
+
 Um evento pode ser uma nova edição de um evento que ocorre em série. Assim, outra informação para o evento é qual o evento principal ao qual ele está relacionado.
 
-Essas são informações básicas do evento e são usadas para gerar o site do evento. Outras informações podem ser registradas na forma de páginas para o site do evento.
+Essas são informações estruturadas do evento e são usadas para gerar o site do evento. Outras informações podem ser registradas na forma de páginas para o site do evento.
 
 ## Páginas
 
@@ -38,4 +69,4 @@ No caso de inscrição gratuita, deve ser possível indicar se a inscrição é 
 
 ### Inscrição paga
 
-No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui nome, descrição e custo. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele.
+No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui: nome, descrição e preço. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele.
