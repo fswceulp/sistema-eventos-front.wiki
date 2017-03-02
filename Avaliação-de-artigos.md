@@ -32,8 +32,21 @@ Como alternativa ao envio do e-mail, o **administrador do evento** pode cadastra
 
 ## 3a. etapa: Distribuir artigos para os avaliadores
 
-Uma vez que concluída a etapa de definir os avaliadores, o **administrador do evento** pode distribuir os artigos para os avaliadores. Este é um processo manual por meio do qual os avaliadores recebem os artigos que irão avaliar.
+Uma vez que concluída a etapa de definir os avaliadores, o **administrador do evento** pode distribuir os artigos para os avaliadores. Este é um processo manual por meio do qual os **avaliadores** recebem os artigos que irão avaliar e são notificados por e-mail de que isso ocorreu.
 
-## 3a. etapa: Avaliação
+## 4a. etapa: Avaliação
 
-A terceira etapa é realizada pelos avaliadores. Efeti
+Uma vez que os **avaliadores** tenham recebido acesso aos artigos que irão avaliar, informam a pontuação ou detalhes da avaliação para cada critério de avaliação. O **avaliador** pode salvar uma avaliação para concluí-la posteriormente ou concluí-la.
+
+## 5a. etapa: Conferência e publicação dos resultados
+
+Depois que os **avaliadores** concluem as avaliações de artigos, o **administrador do evento** confere as avaliações e as indicações dos avaliadores e seleciona os artigos desejados para serem publicados no evento.
+
+Quanto à publicação dos artigos, o processo pode ocorrer de duas formas:
+
+a) **sem correções**: neste caso, a versão dos artigos que os autores enviaram é utilizada como *versão final*
+b) **com correções**: o **administrador do evento** pode solicitar aos autores o envio de uma *versão final*
+
+Em qualquer um dos casos, o **administrador do evento** pode cadastrar uma *versão final* do artigo (usada na publicação). A *versão final* deve estar em formato PDF.
+
+Ainda na publicação, o **administrador do evento** pode definir a página inicial e final do artigo e também pode enviar um arquivo (em formato PDF) completo com todos os artigos publicados (anais).
