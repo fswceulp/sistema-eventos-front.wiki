@@ -8,13 +8,15 @@ A primeira etapa é o **administrador do evento** configurar a avaliação, cada
 
 * nome
 * descrição (ajuda)
-* tipo: o tipo pode ser 
+* tipo: o tipo pode ser
   * objetivo: indica que o critério pode ser avaliado de duas formas:
-    a) numérico: numa escala de 1 a 5;
+    a) numérico: numa escala de 1 a 5; ou
     b) lógico: verdadeiro ou falso.
   * subjetivo: indica que o critério será avaliado de forma textual
 
 Além disso, o **administrador do evento** pode determinar um prazo para os avaliadores realizarem suas atividades.
+
+Nesta configuração dos critérios, o **administrador do evento** pode copiar os critérios de uma edição anterior do evento.
 
 ### Exemplos de critérios
 
@@ -28,9 +30,13 @@ Além disso, o **administrador do evento** pode determinar um prazo para os aval
 
 A avaliação de artigos é realizada por avaliadores, que são convidados pelo **administrador do evento**. Os avaliadores são convidados por e-mail, por meio do qual recebem uma URL que permite acessar o sistema ou criar uma conta de usuário para, posteriormente, confirmar ou negar a participação no processo de avaliação.
 
+Neste processo, o **administrador do evento** pode enviar o convite para os avaliadores de uma edição anterior do evento.
+
 ### Cadastrar avaliadores manualmente
 
 Como alternativa ao envio do e-mail, o **administrador do evento** pode cadastrar avaliadores manualmente. Neste caso, não é necessária uma confirmação do avaliador.
+
+O **administrador do evento** pode copiar os avaliadores de uma edição anterior do evento.
 
 ## 3a. etapa: Distribuir artigos para os avaliadores
 
