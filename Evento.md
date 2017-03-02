@@ -36,7 +36,7 @@ Os responsáveis pela atividade prática também podem ser vistos como palestran
 
 Os eventos acadêmico-científicos possuem algumas características especiais:
 
-* **artigos**: o evento pode receber o envio de trabalhos conhecidos como *artigos científicos*. A página [Submissão de artigos](submissao-de-artigos) trata mais sobre esse assunto e apresenta mais detalhes
+* **artigos**: o evento pode receber o envio de trabalhos conhecidos como *artigos científicos*. A página [Submissão de artigos](Submiss%C3%A3o-de-artigos) trata mais sobre esse assunto e apresenta mais detalhes
 * **sessões técnicas**: um tipo especial de item da programação do evento que adiciona: lista de apresentações. Cada item da lista de apresentações contém: data e hora de início, data e hora de término, artigo relacionado
 
 ## Edições de um evento
