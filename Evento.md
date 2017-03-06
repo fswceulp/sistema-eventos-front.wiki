@@ -67,25 +67,4 @@ O menu do site do evento permite acessar os conteúdos do site. Cada item do men
 
 As notícias são uma forma de divulgar informações adicionais e pontuais. Para a notícia há: título e conteúdo.
 
-## Inscrições e pagamentos
 
-O evento pode receber inscrições. Nesse caso, pessoas podem se inscrever para participar do evento.
-
-A inscrição no evento pode ser gratuita ou paga.
-
-### Inscrição gratuita
-
-No caso de inscrição gratuita, deve ser possível indicar se a inscrição é confirmada automaticamente ou se é necessário que um **administrador do evento** confirme a inscrição.
-
-### Inscrição paga
-
-No caso da inscrição paga é usado o sistema de **ticket**. Um ticket possui: nome, descrição e preço. Assim, o administrador do evento pode registrar no sistema os diferentes tickets que dão acesso ao evento ou a partes dele. Por fim,
-
-### Exemplos
-
-|Ticket|Descrição|Preço    |
-|------|---------|---------|
-|Ingresso sem minicurso|Dá direito a pasta e camiseta|   R$ 40,00|
-|Ingresso com 1 minicurso|Dá direito a pasta, camiseta e um minicurso|   R$ 60,00|
-|Ingresso com 2 minicursos|Dá direito a pasta, camiseta e dois minicursos|   R$ 80,00|
-|Ingresso com 1 minicurso - estudante secundarista|Apenas para estudantes comprovadamente no ensino médio, dá direito a pasta, camiseta e um minicurso|   R$ 20,00|
