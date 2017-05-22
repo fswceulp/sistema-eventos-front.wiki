@@ -6,3 +6,5 @@ Artigo científico contém os dados:
 * **resumo**
 * **palavras-chave**: lista de termos separados por vírgula (ou array de termos, conforme o caso)
 * **URL do arquivo**: uma URL que permite o download do arquivo associado ao artigo (por exemplo, um arquivo em formato PDF)
+
+Na tela do artigo, na lista dos autores, cada item da lista deve ser um link para a página do autor.
