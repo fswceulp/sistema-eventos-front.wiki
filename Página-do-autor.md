@@ -1,0 +1,1 @@
+A página do autor representa um "perfil público" do autor no sistema. Deve apresentar as informações do autor (nome, e-mail, instituição) e a lista de artigos dos quais é autor. Cada item da lista deve ser um link para a tela do [Artigo](https://github.com/fswceulp/sistema-eventos-front/wiki/Artigo-cient%C3%ADfico).
