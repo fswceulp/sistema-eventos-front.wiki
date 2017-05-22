@@ -1,7 +1,8 @@
-Para cada artigo é necessário informar:
+Artigo científico contém os dados:
 
 * **título**
 * **autores**: podem ser usuários do sistema ou não. No último caso, deve-se informar: nome completo, filiação e e-mail de contato
 * **ordem de autores**: primeiro autor considerado como "autor principal"
 * **resumo**
-* **palavras-chave**
+* **palavras-chave**: lista de termos separados por vírgula (ou array de termos, conforme o caso)
+* **URL do arquivo**: uma URL que permite o download do arquivo associado ao artigo (por exemplo, um arquivo em formato PDF)
