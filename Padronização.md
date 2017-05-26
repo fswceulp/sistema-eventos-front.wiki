@@ -9,7 +9,7 @@
 *  Excluir: Utilizar ícone de lixeira (trash), para a cor utilizar o padrão "danger" do bootstrap;
 
 ### Botões de ação
-*  Salvar: Utilizar a palavra "salvar" no botão, para cor utilizar o padrão "success" do bootstrap;
+*  Salvar/Confirmar: Utilizar a palavra "salvar" no botão, para cor utilizar o padrão "success" do bootstrap;
 *  Cancelar: Utilizar a palavra "cancelar" no botão, para cor, utilizar o padrão "danger" do bootstrap;
 
 ### Alertas
