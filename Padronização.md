@@ -27,4 +27,4 @@
 ### Tabelas
 * Utilizar padrão do bootstrap
   * Primeira linha (cabeçalho) com os títulos de cada coluna
-  * A ultima coluna sendo as opções para o usuário (Caso hajam)
+  * A ultima coluna sendo as opções para o usuário (Caso existam)
